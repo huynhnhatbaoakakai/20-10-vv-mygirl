@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💖 20/10 — Gửi em 💌</title>
+  
+  <!-- Font Lexend -->
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Confetti nền -->
+  <canvas id="confetti"></canvas>
+  <!-- Vùng ảnh bay quanh -->
+  <div id="floatingImages"></div>
+  <!-- Nội dung chính -->
+  <div class="container">
+    <h1>💖 Chúc Sienna 20/10 thật vui vẻ 💖</h1>
+    <p class="subtitle">Nhấn vào nút bên dưới để nhận một điều bất ngờ nhé ✨</p>
+    <button id="openLetterBtn">Nhận lời chúc 💌</button>
+  </div>
+
+  <!-- Popup overlay -->
+  <div id="overlay" class="overlay">
+    <div class="letter">
+      <p id="letterText"></p>
+      <button id="closeLetter">Đóng 💫</button>
+    </div>
+  </div>
+
+  <!-- Nhạc nền -->
+  <audio id="bgMusic" src="music.mp3"></audio>
+
+  <!-- Script -->
+  <script src="script.js" defer></script>
+</body>
+</html>
